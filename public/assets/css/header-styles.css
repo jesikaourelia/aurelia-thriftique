@@ -1,0 +1,48 @@
+/* Header Specific Styles */
+.search-bar {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.search-form {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.search-bar input {
+    padding: 8px 35px 8px 15px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    width: 180px;
+    font-size: 14px;
+    outline: none;
+    transition: width 0.3s ease;
+}
+
+.search-bar input:focus {
+    width: 220px;
+    border-color: var(--accent-pink);
+}
+
+.search-btn {
+    position: absolute;
+    right: 8px;
+    background: none;
+    border: none;
+    color: #999;
+    cursor: pointer;
+    padding: 4px;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.search-btn:hover {
+    color: var(--accent-pink);
+}
+
+/* Remove the old search bar pseudo-element */
+.search-bar::before {
+    display: none;
+}

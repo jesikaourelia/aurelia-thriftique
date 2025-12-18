@@ -1,0 +1,95 @@
+/* Login Type Toggle Styles */
+.login-type-toggle {
+    display: flex;
+    background: var(--light-gray);
+    border-radius: 15px;
+    padding: 4px;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.toggle-btn {
+    flex: 1;
+    padding: 12px 20px;
+    border: none;
+    background: transparent;
+    color: var(--text-light);
+    font-weight: 500;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    position: relative;
+    z-index: 2;
+}
+
+.toggle-btn:hover {
+    color: var(--text-dark);
+}
+
+.toggle-btn.active {
+    background: var(--white);
+    color: var(--accent-pink);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.toggle-btn i {
+    font-size: 16px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+    .login-type-toggle {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .toggle-btn {
+        padding: 15px;
+    }
+}
+
+/* Integration with existing auth styles */
+.auth-form-container {
+    position: relative;
+}
+
+.login-type-toggle {
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+/* Back to Homepage Button */
+.back-to-home {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.btn-home {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    background: var(--white);
+    color: var(--accent-pink);
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 500;
+    border: 1px solid var(--accent-pink);
+    transition: all 0.3s ease;
+}
+
+.btn-home:hover {
+    background: var(--accent-pink);
+    color: var(--white);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(233, 30, 99, 0.2);
+}
+
+.btn-home i {
+    font-size: 12px;
+}

@@ -1,0 +1,227 @@
+/* New About Page Styles */
+.about-page {
+    padding-top: 20px;
+    background: var(--white);
+}
+
+.about-main {
+    padding: 60px 20px;
+}
+
+.about-container {
+    display: flex;
+    max-width: 1400px;
+    margin: 0 auto;
+    min-height: 80vh;
+    gap: 30px;
+}
+
+.about-column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+}
+
+.about-left {
+    background: var(--primary-pink);
+    border-radius: 20px 0 0 20px;
+}
+
+.about-center {
+    background: linear-gradient(rgba(255, 226, 226, 0.2), rgba(255, 199, 199, 0.2));
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-right {
+    background: var(--secondary-pink);
+    border-radius: 0 20px 20px 0;
+}
+
+.brand-identity h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.identity-content p {
+    font-size: 1rem;
+    color: var(--text-light);
+    line-height: 1.8;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.about-visual {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.visual-collage {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.brand-logo-center {
+    text-align: center;
+    position: relative;
+}
+
+.logo-circle-img {
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+    border-radius: 50%;
+    box-shadow: 0 15px 40px rgba(255, 158, 158, 0.3);
+    margin-bottom: 20px;
+}
+
+.tagline {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--accent-pink);
+    background: var(--white);
+    padding: 10px 20px;
+    border-radius: 25px;
+    display: inline-block;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.brand-description {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.description-content p {
+    font-size: 1rem;
+    color: var(--text-light);
+    line-height: 1.8;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.slogan-quote {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--accent-pink);
+    text-align: center;
+    margin: 25px 0;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 10px;
+    font-style: italic;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .about-container {
+        flex-direction: column;
+        min-height: auto;
+        gap: 20px;
+    }
+    
+    .about-column {
+        padding: 30px 20px;
+    }
+    
+    .about-left {
+        border-radius: 20px 20px 0 0;
+    }
+    
+    .about-right {
+        border-radius: 0 0 20px 20px;
+    }
+    
+    .about-center {
+        background: rgba(255, 226, 226, 0.15);
+        min-height: 400px;
+    }
+    
+    .logo-circle-img {
+        width: 250px;
+        height: 250px;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-main {
+        padding: 40px 15px;
+    }
+    
+    .about-column {
+        padding: 25px 15px;
+    }
+    
+    .brand-identity h2 {
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+    }
+    
+    .identity-content p,
+    .description-content p {
+        font-size: 0.95rem;
+        margin-bottom: 15px;
+    }
+    
+    .logo-circle-img {
+        width: 200px;
+        height: 200px;
+    }
+    
+    .tagline {
+        font-size: 1.1rem;
+        padding: 8px 16px;
+    }
+    
+    .slogan-quote {
+        font-size: 1.1rem;
+        margin: 20px 0;
+        padding: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-column {
+        padding: 20px 10px;
+    }
+    
+    .brand-identity h2 {
+        font-size: 1.3rem;
+    }
+    
+    .identity-content p,
+    .description-content p {
+        font-size: 0.9rem;
+    }
+    
+    .logo-circle-img {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .tagline {
+        font-size: 1rem;
+        padding: 6px 12px;
+    }
+    
+    .slogan-quote {
+        font-size: 1rem;
+        margin: 15px 0;
+        padding: 10px;
+    }
+}
